@@ -1,9 +1,14 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
   cacheComponents: true,
   partialPrefetching: true,
+  images: {
+    // Unsplash (imgix) and Wikimedia Commons both resize at the edge, so frames are
+    // requested at the exact responsive width straight from their CDNs.
+    loader: "custom",
+    loaderFile: "./src/lib/image-loader.ts",
+  },
   turbopack: {
     rules: {
       "*.css": {

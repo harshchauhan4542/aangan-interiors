@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Aangan Interiors — sample website
 
-## Getting Started
+A sample website for an Indian interior design and turnkey build studio, built to show to prospective clients. The studio, projects, reviews, stats and prices are placeholder content, and there is deliberately no contact information on the site.
 
-First, run the development server:
+## Stack
+
+- Next.js 16 (App Router, Cache Components) with React 19 and TypeScript
+- Tailwind CSS 4
+- GSAP (ScrollTrigger, SplitText, Flip, Draggable, CustomEase) with `@gsap/react`
+- Lenis smooth scrolling
+
+## Pages
+
+| Route | What it is |
+| --- | --- |
+| `/` | Homepage: hero slideshow with lead form, stats, services, projects, before/after slider, kitchen collections, process, ₹ cost estimator, packages, Indian craft, reviews, FAQ, journal |
+| `/projects`, `/projects/[slug]` | Filterable project archive and eight case studies with photo lightbox |
+| `/services` | Nine services with inclusions and starting prices |
+| `/about` | Studio story, timeline, team, factory, image credits |
+| `/contact` | Consultation request form |
+| `/journal`, `/journal/[slug]` | Design insight articles |
+
+## Run it
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev        # http://localhost:3000
+npm run build      # production build
+npm run typecheck
+npm run lint
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Re-branding for a client
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Studio name, copy, services, packages, FAQ: `src/lib/site.ts`
+- Projects: `src/lib/projects.ts`
+- Journal articles: `src/lib/journal.ts`
+- Colours and type: `src/app/globals.css`
+- Set `NEXT_PUBLIC_SITE_URL` to the live domain for canonical URLs and the sitemap.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The lead form (`src/app/actions.ts`) validates submissions and logs them on the server; connect it to email, a CRM or the WhatsApp Business API before using it for a real studio.
 
-## Learn More
+## Images
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Photography is library imagery from Unsplash and Wikimedia Commons, validated and curated by the scripts in `scripts/` (`npm run assets:scrape`, `npm run assets:curate`) into `src/data/scraped-assets.json`. Credits and licences are listed on the About page. Replace with the studio's own photography before launch.

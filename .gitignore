@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# asset pipeline working files (regenerate with `npm run assets:scrape`)
+/scripts/raw-assets.json
+/scripts/sheets/

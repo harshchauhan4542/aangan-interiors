@@ -1,0 +1,1123 @@
+{
+  "meta": {
+    "generatedAt": "2026-10-31T09:25:56.713Z",
+    "pipeline": [
+      "scripts/scrape-assets.mjs",
+      "scripts/contact-sheet.mjs",
+      "scripts/curate-assets.mjs"
+    ],
+    "sources": [
+      "Unsplash CDN (images.unsplash.com)",
+      "Wikimedia Commons API (upload.wikimedia.org)"
+    ],
+    "validated": 48,
+    "variantsValidated": 192,
+    "note": "Library imagery for the prototype. Replace with the studio's own commissioned photography before launch."
+  },
+  "images": {
+    "archLiving": {
+      "key": "archLiving",
+      "alt": "Double-height living room with tall arched black-framed windows, exposed timber beams and a white fireplace.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=2000&q=85",
+      "width": 3000,
+      "height": 4000,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1600210491892-03d54c0aaf87"
+    },
+    "velvetDining": {
+      "key": "velvetDining",
+      "alt": "Dining room with emerald velvet chairs around a marble table under a sculptural globe chandelier.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=2000&q=85",
+      "width": 7680,
+      "height": 4320,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1617806118233-18e1de247200"
+    },
+    "chandelierBedroom": {
+      "key": "chandelierBedroom",
+      "alt": "Master bedroom with a crystal chandelier, upholstered headboard and framed gold-leaf artworks.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1617098900591-3f90928e8c54?auto=format&fit=crop&w=2000&q=85",
+      "width": 4800,
+      "height": 6000,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1617098900591-3f90928e8c54?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1617098900591-3f90928e8c54?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1617098900591-3f90928e8c54?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1617098900591-3f90928e8c54?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1617098900591-3f90928e8c54"
+    },
+    "oakKitchen": {
+      "key": "oakKitchen",
+      "alt": "Kitchen with a white quartz island, oak tall units and three black pendant lights.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=2000&q=85",
+      "width": 4500,
+      "height": 3000,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1600585152220-90363fe7e115"
+    },
+    "stoneBath": {
+      "key": "stoneBath",
+      "alt": "Blush stone bathtub set on river pebbles against a honed grey stone wall.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=2000&q=85",
+      "width": 6547,
+      "height": 4365,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1507652313519-d4e9174996dd"
+    },
+    "villaDusk": {
+      "key": "villaDusk",
+      "alt": "Two-storey villa clad in dark timber at dusk, every window glowing warm beneath a large tree.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2000&q=85",
+      "width": 4500,
+      "height": 3000,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1600585154340-be6161a56a0c"
+    },
+    "walnutLiving": {
+      "key": "walnutLiving",
+      "alt": "Open living room with a full-height wood-panelled wall, pale sofas and floor-to-ceiling glazing.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=85",
+      "width": 4500,
+      "height": 3060,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1600607687939-ce8a6c25118c"
+    },
+    "stairHall": {
+      "key": "stairHall",
+      "alt": "Double-height white stair hall with oak treads and a slim steel balustrade.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=2000&q=85",
+      "width": 3648,
+      "height": 5472,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1502005229762-cf1b2da7c5d6"
+    },
+    "poolStair": {
+      "key": "poolStair",
+      "alt": "Floating timber stair beside full-height glazing that opens onto a pool deck.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1600573472550-8090b5e0745e?auto=format&fit=crop&w=2000&q=85",
+      "width": 6720,
+      "height": 4480,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1600573472550-8090b5e0745e?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1600573472550-8090b5e0745e?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1600573472550-8090b5e0745e?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1600573472550-8090b5e0745e?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1600573472550-8090b5e0745e"
+    },
+    "tuftedBedroom": {
+      "key": "tuftedBedroom",
+      "alt": "Bedroom with a channel-tufted grey headboard, brass pendant lights and soft layered bedding.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=2000&q=85",
+      "width": 6000,
+      "height": 6000,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1616594039964-ae9021a400a0"
+    },
+    "artLiving": {
+      "key": "artLiving",
+      "alt": "Living room with a deep olive feature wall, three framed ink artworks and a low walnut coffee table.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1618219740975-d40978bb7378?auto=format&fit=crop&w=2000&q=85",
+      "width": 8533,
+      "height": 4500,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1618219740975-d40978bb7378?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1618219740975-d40978bb7378?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1618219740975-d40978bb7378?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1618219740975-d40978bb7378?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1618219740975-d40978bb7378"
+    },
+    "caneConsole": {
+      "key": "caneConsole",
+      "alt": "Cane-fronted oak console under a round mirror and a woven pendant.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=2000&q=85",
+      "width": 3240,
+      "height": 5760,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1618219908412-a29a1bb7b86e"
+    },
+    "greenKitchen": {
+      "key": "greenKitchen",
+      "alt": "Kitchen with dark green shaker cabinets, white tiles, open shelves and brass hardware.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1600489000022-c2086d79f9d4?auto=format&fit=crop&w=2000&q=85",
+      "width": 3000,
+      "height": 4000,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1600489000022-c2086d79f9d4?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1600489000022-c2086d79f9d4?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1600489000022-c2086d79f9d4?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1600489000022-c2086d79f9d4?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1600489000022-c2086d79f9d4"
+    },
+    "greyBath": {
+      "key": "greyBath",
+      "alt": "Grey stone bathroom with a black vessel basin, backlit round mirror and freestanding tub.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1604709177225-055f99402ea3?auto=format&fit=crop&w=2000&q=85",
+      "width": 4500,
+      "height": 3000,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1604709177225-055f99402ea3?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1604709177225-055f99402ea3?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1604709177225-055f99402ea3?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1604709177225-055f99402ea3?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1604709177225-055f99402ea3"
+    },
+    "mirrorLiving": {
+      "key": "mirrorLiving",
+      "alt": "Cream living room with a curved boucle sofa, sunburst mirrors and a round marble coffee table.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1631679706909-1844bbd07221?auto=format&fit=crop&w=2000&q=85",
+      "width": 5688,
+      "height": 4166,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1631679706909-1844bbd07221?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1631679706909-1844bbd07221?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1631679706909-1844bbd07221?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1631679706909-1844bbd07221?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1631679706909-1844bbd07221"
+    },
+    "orangeBedroom": {
+      "key": "orangeBedroom",
+      "alt": "Bedroom with a navy rug, rust upholstered ottomans and a vivid abstract painting above the bed.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=2000&q=85",
+      "width": 4708,
+      "height": 3187,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1540518614846-7eded433c457"
+    },
+    "whiteKitchen": {
+      "key": "whiteKitchen",
+      "alt": "White modular kitchen with handle-less shutters, a breakfast counter and black pendant lights.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=2000&q=85",
+      "width": 4288,
+      "height": 2848,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1484154218962-a197022b5858"
+    },
+    "brightLiving": {
+      "key": "brightLiving",
+      "alt": "Bright living room with grey sofas, white shutters and a low white coffee table.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1616137466211-f939a420be84?auto=format&fit=crop&w=2000&q=85",
+      "width": 5760,
+      "height": 3240,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1616137466211-f939a420be84?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1616137466211-f939a420be84?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1616137466211-f939a420be84?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1616137466211-f939a420be84?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1616137466211-f939a420be84"
+    },
+    "poolVilla": {
+      "key": "poolVilla",
+      "alt": "White bungalow with a timber-lined overhang reflected in a long swimming pool.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=2000&q=85",
+      "width": 5969,
+      "height": 3979,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1613490493576-7fde63acd811"
+    },
+    "clerestoryLiving": {
+      "key": "clerestoryLiving",
+      "alt": "Low living room lit by a long ribbon window, oak floor, linen sofa and a sculptural floor lamp.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=2000&q=85",
+      "width": 6144,
+      "height": 3240,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1618221195710-dd6b41faaea6"
+    },
+    "greySofa": {
+      "key": "greySofa",
+      "alt": "Grey sofa with a chunky knit throw, round timber side tables and framed prints.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&fit=crop&w=2000&q=85",
+      "width": 4000,
+      "height": 6000,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1583847268964-b28dc8f51f92"
+    },
+    "whiteBath": {
+      "key": "whiteBath",
+      "alt": "Freestanding white bath beneath a clerestory window with a wall-mounted tap.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=2000&q=85",
+      "width": 6016,
+      "height": 4016,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1620626011761-996317b8d101"
+    },
+    "sunroom": {
+      "key": "sunroom",
+      "alt": "Sunroom living area with white sofas, black armchairs and glazing on three sides.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1503174971373-b1f69850bded?auto=format&fit=crop&w=2000&q=85",
+      "width": 3715,
+      "height": 2362,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1503174971373-b1f69850bded?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1503174971373-b1f69850bded?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1503174971373-b1f69850bded?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1503174971373-b1f69850bded?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1503174971373-b1f69850bded"
+    },
+    "leatherLiving": {
+      "key": "leatherLiving",
+      "alt": "Living room with a cognac leather sofa, a gallery wall of black-and-white prints and potted palms.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=2000&q=85",
+      "width": 4000,
+      "height": 3000,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1600210492486-724fe5c67fb0"
+    },
+    "greyBedroom": {
+      "key": "greyBedroom",
+      "alt": "Bedroom in white and grey with a black side chair and framed art above the bed.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=2000&q=85",
+      "width": 6000,
+      "height": 4000,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1595526114035-0d45ed16cfbf"
+    },
+    "lifestyleKitchen": {
+      "key": "lifestyleKitchen",
+      "alt": "Kitchen counter in grey marble with copper cookware, fresh lemons and herbs.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=2000&q=85",
+      "width": 5930,
+      "height": 3554,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1556911220-bff31c812dba"
+    },
+    "roundTableLiving": {
+      "key": "roundTableLiving",
+      "alt": "Light living room with a round pedestal table, neutral sofa and a gallery wall.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=2000&q=85",
+      "width": 6912,
+      "height": 3888,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1616486338812-3dadae4b4ace"
+    },
+    "rattanLiving": {
+      "key": "rattanLiving",
+      "alt": "Living room with rattan pendant lamps, a mustard pouf and a grey sofa against a grey wall.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=2000&q=85",
+      "width": 4096,
+      "height": 4096,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1615529182904-14819c35db37"
+    },
+    "officeWhite": {
+      "key": "officeWhite",
+      "alt": "Bright office with a long white meeting table, blue chairs and a blue lounge sofa.",
+      "source": "wikimedia-commons",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/White_minimal_interior_%28Unsplash%29.jpg/1920px-White_minimal_interior_%28Unsplash%29.jpg",
+      "width": 7360,
+      "height": 4912,
+      "variants": {
+        "640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/White_minimal_interior_%28Unsplash%29.jpg/960px-White_minimal_interior_%28Unsplash%29.jpg",
+        "960": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/White_minimal_interior_%28Unsplash%29.jpg/960px-White_minimal_interior_%28Unsplash%29.jpg",
+        "1280": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/White_minimal_interior_%28Unsplash%29.jpg/1280px-White_minimal_interior_%28Unsplash%29.jpg",
+        "1920": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/White_minimal_interior_%28Unsplash%29.jpg/1920px-White_minimal_interior_%28Unsplash%29.jpg"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Breather breather",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:White_minimal_interior_(Unsplash).jpg"
+    },
+    "officeLounge": {
+      "key": "officeLounge",
+      "alt": "Office lounge with sculptural armchairs, a black arc lamp and tall factory windows.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=2000&q=85",
+      "width": 3762,
+      "height": 2508,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1524758631624-e2822e304c36"
+    },
+    "officeCorridor": {
+      "key": "officeCorridor",
+      "alt": "Office corridor with a polished concrete floor, slate walls and a pantry with black appliances.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=2000&q=85",
+      "width": 2301,
+      "height": 1536,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1497366216548-37526070297c"
+    },
+    "officeDesk": {
+      "key": "officeDesk",
+      "alt": "A desk corner with a wall lamp and a timber ladder shelf holding magazines.",
+      "source": "wikimedia-commons",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Minimalist_office_decor_at_1540_7th_St_%28Unsplash%29.jpg/1920px-Minimalist_office_decor_at_1540_7th_St_%28Unsplash%29.jpg",
+      "width": 3600,
+      "height": 2400,
+      "variants": {
+        "640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Minimalist_office_decor_at_1540_7th_St_%28Unsplash%29.jpg/960px-Minimalist_office_decor_at_1540_7th_St_%28Unsplash%29.jpg",
+        "960": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Minimalist_office_decor_at_1540_7th_St_%28Unsplash%29.jpg/960px-Minimalist_office_decor_at_1540_7th_St_%28Unsplash%29.jpg",
+        "1280": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Minimalist_office_decor_at_1540_7th_St_%28Unsplash%29.jpg/1280px-Minimalist_office_decor_at_1540_7th_St_%28Unsplash%29.jpg",
+        "1920": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Minimalist_office_decor_at_1540_7th_St_%28Unsplash%29.jpg/1920px-Minimalist_office_decor_at_1540_7th_St_%28Unsplash%29.jpg"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Breather breather",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Minimalist_office_decor_at_1540_7th_St_(Unsplash).jpg"
+    },
+    "resortCourt": {
+      "key": "resortCourt",
+      "alt": "Whitewashed boutique hotel at dusk, palms mirrored in a still pool.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=2000&q=85",
+      "width": 4896,
+      "height": 3264,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1551882547-ff40c63fe5fa"
+    },
+    "hotelRoom": {
+      "key": "hotelRoom",
+      "alt": "Guest room with a low timber bench at the foot of the bed and tall sheer-curtained windows.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=2000&q=85",
+      "width": 3750,
+      "height": 2500,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1582719478250-c89cae4dc85b"
+    },
+    "warmDining": {
+      "key": "warmDining",
+      "alt": "Dining room in low light, two enamel pendants pooling warm light over the table.",
+      "source": "wikimedia-commons",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Warm_light_in_the_dining_room_%28Unsplash%29.jpg/1920px-Warm_light_in_the_dining_room_%28Unsplash%29.jpg",
+      "width": 5596,
+      "height": 3800,
+      "variants": {
+        "640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Warm_light_in_the_dining_room_%28Unsplash%29.jpg/960px-Warm_light_in_the_dining_room_%28Unsplash%29.jpg",
+        "960": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Warm_light_in_the_dining_room_%28Unsplash%29.jpg/960px-Warm_light_in_the_dining_room_%28Unsplash%29.jpg",
+        "1280": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Warm_light_in_the_dining_room_%28Unsplash%29.jpg/1280px-Warm_light_in_the_dining_room_%28Unsplash%29.jpg",
+        "1920": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Warm_light_in_the_dining_room_%28Unsplash%29.jpg/1920px-Warm_light_in_the_dining_room_%28Unsplash%29.jpg"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "eberhard grossgasteiger eberhardgross",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Warm_light_in_the_dining_room_(Unsplash).jpg"
+    },
+    "poolDeck": {
+      "key": "poolDeck",
+      "alt": "Resort pool deck with timber loungers and a thatched pavilion at sunset.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=2000&q=85",
+      "width": 4032,
+      "height": 2688,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1566073771259-6a8506099945"
+    },
+    "havaliCourt": {
+      "key": "havaliCourt",
+      "alt": "Painted haveli courtyard in Shekhawati with arched doorways, frescoes and a central fountain.",
+      "source": "wikimedia-commons",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Le_Prince_Haveli_courtyard.JPG/1920px-Le_Prince_Haveli_courtyard.JPG",
+      "width": 2560,
+      "height": 1920,
+      "variants": {
+        "640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Le_Prince_Haveli_courtyard.JPG/960px-Le_Prince_Haveli_courtyard.JPG",
+        "960": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Le_Prince_Haveli_courtyard.JPG/960px-Le_Prince_Haveli_courtyard.JPG",
+        "1280": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Le_Prince_Haveli_courtyard.JPG/1280px-Le_Prince_Haveli_courtyard.JPG",
+        "1920": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Le_Prince_Haveli_courtyard.JPG/1920px-Le_Prince_Haveli_courtyard.JPG"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Behenjara",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Le_Prince_Haveli_courtyard.JPG"
+    },
+    "sandstoneCourt": {
+      "key": "sandstoneCourt",
+      "alt": "Carved golden sandstone courtyard in Jaisalmer with jharokha balconies and a chequered floor.",
+      "source": "wikimedia-commons",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Carved_sandstone_courtyard_interior%2C_Jaisalmer.jpg/1920px-Carved_sandstone_courtyard_interior%2C_Jaisalmer.jpg",
+      "width": 3024,
+      "height": 4032,
+      "variants": {
+        "640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Carved_sandstone_courtyard_interior%2C_Jaisalmer.jpg/960px-Carved_sandstone_courtyard_interior%2C_Jaisalmer.jpg",
+        "960": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Carved_sandstone_courtyard_interior%2C_Jaisalmer.jpg/960px-Carved_sandstone_courtyard_interior%2C_Jaisalmer.jpg",
+        "1280": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Carved_sandstone_courtyard_interior%2C_Jaisalmer.jpg/1280px-Carved_sandstone_courtyard_interior%2C_Jaisalmer.jpg",
+        "1920": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Carved_sandstone_courtyard_interior%2C_Jaisalmer.jpg/1920px-Carved_sandstone_courtyard_interior%2C_Jaisalmer.jpg"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Reema Jalihal",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Carved_sandstone_courtyard_interior,_Jaisalmer.jpg"
+    },
+    "carvedDoor": {
+      "key": "carvedDoor",
+      "alt": "Pair of carved teak doors from South India with studded square panels.",
+      "source": "wikimedia-commons",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/WLA_haa_Carved_Wooden_Doors_South_India_ca_18th_century.jpg/1920px-WLA_haa_Carved_Wooden_Doors_South_India_ca_18th_century.jpg",
+      "width": 2681,
+      "height": 4494,
+      "variants": {
+        "640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/WLA_haa_Carved_Wooden_Doors_South_India_ca_18th_century.jpg/960px-WLA_haa_Carved_Wooden_Doors_South_India_ca_18th_century.jpg",
+        "960": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/WLA_haa_Carved_Wooden_Doors_South_India_ca_18th_century.jpg/960px-WLA_haa_Carved_Wooden_Doors_South_India_ca_18th_century.jpg",
+        "1280": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/WLA_haa_Carved_Wooden_Doors_South_India_ca_18th_century.jpg/1280px-WLA_haa_Carved_Wooden_Doors_South_India_ca_18th_century.jpg",
+        "1920": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/WLA_haa_Carved_Wooden_Doors_South_India_ca_18th_century.jpg/1920px-WLA_haa_Carved_Wooden_Doors_South_India_ca_18th_century.jpg"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Hiart",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:WLA_haa_Carved_Wooden_Doors_South_India_ca_18th_century.jpg"
+    },
+    "terrazzo": {
+      "key": "terrazzo",
+      "alt": "Terrazzo floor with marble chips in white, red and green from an old Indian home.",
+      "source": "wikimedia-commons",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/A_terrazzo_floor_in_an_old_Indian_Home.jpg/1920px-A_terrazzo_floor_in_an_old_Indian_Home.jpg",
+      "width": 3264,
+      "height": 2448,
+      "variants": {
+        "640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/A_terrazzo_floor_in_an_old_Indian_Home.jpg/960px-A_terrazzo_floor_in_an_old_Indian_Home.jpg",
+        "960": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/A_terrazzo_floor_in_an_old_Indian_Home.jpg/960px-A_terrazzo_floor_in_an_old_Indian_Home.jpg",
+        "1280": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/A_terrazzo_floor_in_an_old_Indian_Home.jpg/1280px-A_terrazzo_floor_in_an_old_Indian_Home.jpg",
+        "1920": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/A_terrazzo_floor_in_an_old_Indian_Home.jpg/1920px-A_terrazzo_floor_in_an_old_Indian_Home.jpg"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Pegerner",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:A_terrazzo_floor_in_an_old_Indian_Home.jpg"
+    },
+    "palaceArches": {
+      "key": "palaceArches",
+      "alt": "Scalloped arches and a chequered marble floor in the City Palace, Jaipur.",
+      "source": "wikimedia-commons",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Jaipur_city_palace_interior.jpg/1920px-Jaipur_city_palace_interior.jpg",
+      "width": 5616,
+      "height": 3744,
+      "variants": {
+        "640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Jaipur_city_palace_interior.jpg/960px-Jaipur_city_palace_interior.jpg",
+        "960": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Jaipur_city_palace_interior.jpg/960px-Jaipur_city_palace_interior.jpg",
+        "1280": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Jaipur_city_palace_interior.jpg/1280px-Jaipur_city_palace_interior.jpg",
+        "1920": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Jaipur_city_palace_interior.jpg/1920px-Jaipur_city_palace_interior.jpg"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Richard Moross",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Jaipur_city_palace_interior.jpg"
+    },
+    "mirrorWork": {
+      "key": "mirrorWork",
+      "alt": "Sheesh mahal wall of inlaid mirror work around a lattice window, Amber, Jaipur.",
+      "source": "wikimedia-commons",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Amber_Palace_%2CJaipur_%2896010%29.jpg/1920px-Amber_Palace_%2CJaipur_%2896010%29.jpg",
+      "width": 4898,
+      "height": 3265,
+      "variants": {
+        "640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Amber_Palace_%2CJaipur_%2896010%29.jpg/960px-Amber_Palace_%2CJaipur_%2896010%29.jpg",
+        "960": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Amber_Palace_%2CJaipur_%2896010%29.jpg/960px-Amber_Palace_%2CJaipur_%2896010%29.jpg",
+        "1280": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Amber_Palace_%2CJaipur_%2896010%29.jpg/1280px-Amber_Palace_%2CJaipur_%2896010%29.jpg",
+        "1920": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Amber_Palace_%2CJaipur_%2896010%29.jpg/1920px-Amber_Palace_%2CJaipur_%2896010%29.jpg"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Manukrishnan80",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Amber_Palace_,Jaipur_(96010).jpg"
+    },
+    "blockPrint": {
+      "key": "blockPrint",
+      "alt": "Artisan hand block-printing cotton on a long padded table in a Jaipur workshop.",
+      "source": "wikimedia-commons",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Jaipur_03-2016_10_textile_printing.jpg/1920px-Jaipur_03-2016_10_textile_printing.jpg",
+      "width": 4596,
+      "height": 3064,
+      "variants": {
+        "640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Jaipur_03-2016_10_textile_printing.jpg/960px-Jaipur_03-2016_10_textile_printing.jpg",
+        "960": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Jaipur_03-2016_10_textile_printing.jpg/960px-Jaipur_03-2016_10_textile_printing.jpg",
+        "1280": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Jaipur_03-2016_10_textile_printing.jpg/1280px-Jaipur_03-2016_10_textile_printing.jpg",
+        "1920": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Jaipur_03-2016_10_textile_printing.jpg/1920px-Jaipur_03-2016_10_textile_printing.jpg"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "A.Savin",
+      "license": "FAL",
+      "page": "https://commons.wikimedia.org/wiki/File:Jaipur_03-2016_10_textile_printing.jpg"
+    },
+    "brassDiya": {
+      "key": "brassDiya",
+      "alt": "Five-wick brass aarti diya resting on a terrazzo floor.",
+      "source": "wikimedia-commons",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Indian_Arati_diya.jpg/1920px-Indian_Arati_diya.jpg",
+      "width": 2342,
+      "height": 1920,
+      "variants": {
+        "640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Indian_Arati_diya.jpg/960px-Indian_Arati_diya.jpg",
+        "960": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Indian_Arati_diya.jpg/960px-Indian_Arati_diya.jpg",
+        "1280": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Indian_Arati_diya.jpg/1280px-Indian_Arati_diya.jpg",
+        "1920": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Indian_Arati_diya.jpg/1920px-Indian_Arati_diya.jpg"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Amitbsws",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Indian_Arati_diya.jpg"
+    },
+    "litDiya": {
+      "key": "litDiya",
+      "alt": "A single oil diya burning in a brass lamp, warm against a dark background.",
+      "source": "wikimedia-commons",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/A_lit_Diyo.jpg/1920px-A_lit_Diyo.jpg",
+      "width": 6000,
+      "height": 4000,
+      "variants": {
+        "640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/A_lit_Diyo.jpg/960px-A_lit_Diyo.jpg",
+        "960": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/A_lit_Diyo.jpg/960px-A_lit_Diyo.jpg",
+        "1280": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/A_lit_Diyo.jpg/1280px-A_lit_Diyo.jpg",
+        "1920": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/A_lit_Diyo.jpg/1920px-A_lit_Diyo.jpg"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "BRPever",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:A_lit_Diyo.jpg"
+    },
+    "walnut": {
+      "key": "walnut",
+      "alt": "Oiled walnut tabletop with dark heartwood figure.",
+      "source": "wikimedia-commons",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Oberfl%C3%A4che_Wohnzimmertisch.JPG/1920px-Oberfl%C3%A4che_Wohnzimmertisch.JPG",
+      "width": 5184,
+      "height": 3456,
+      "variants": {
+        "640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Oberfl%C3%A4che_Wohnzimmertisch.JPG/960px-Oberfl%C3%A4che_Wohnzimmertisch.JPG",
+        "960": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Oberfl%C3%A4che_Wohnzimmertisch.JPG/960px-Oberfl%C3%A4che_Wohnzimmertisch.JPG",
+        "1280": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Oberfl%C3%A4che_Wohnzimmertisch.JPG/1280px-Oberfl%C3%A4che_Wohnzimmertisch.JPG",
+        "1920": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Oberfl%C3%A4che_Wohnzimmertisch.JPG/1920px-Oberfl%C3%A4che_Wohnzimmertisch.JPG"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Martin Lorenz",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Oberfl%C3%A4che_Wohnzimmertisch.JPG"
+    },
+    "drafting": {
+      "key": "drafting",
+      "alt": "Hands drafting a floor plan in pencil with a scale rule.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=2000&q=85",
+      "width": 6000,
+      "height": 3376,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1503387762-592deb58ef4e"
+    },
+    "site": {
+      "key": "site",
+      "alt": "Site team in hard hats reviewing work on a building floor.",
+      "source": "unsplash",
+      "src": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=2000&q=85",
+      "width": 4928,
+      "height": 3264,
+      "variants": {
+        "640": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=640&q=85",
+        "960": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=960&q=85",
+        "1280": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1280&q=85",
+        "1920": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1920&q=85"
+      },
+      "validation": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/jpeg",
+        "cors": "*"
+      },
+      "credit": "Unsplash",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/1504307651254-35680f356dfd"
+    }
+  }
+}
