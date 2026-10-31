@@ -33,7 +33,7 @@ export function KitchenCollections() {
   const a = img(k.image);
 
   return (
-    <section aria-labelledby="kitchens-title" className="py-24 md:py-32">
+    <section aria-labelledby="kitchens-title" className="py-16 md:py-32">
       <div ref={scope} className="container-x">
         <SectionHeading
           id="kitchens-title"
@@ -42,7 +42,7 @@ export function KitchenCollections() {
           text="Start from a collection, then change any finish, handle or layout. Every kitchen is made in our factory with BWP plywood and a 10-year warranty."
         />
 
-        <div role="tablist" aria-label="Kitchen collections" className="mt-12 flex flex-wrap gap-2">
+        <div role="tablist" aria-label="Kitchen collections" className="chip-row mt-8 md:mt-12">
           {KITCHEN_COLLECTIONS.map((c, i) => (
             <button
               key={c.name}
@@ -52,7 +52,7 @@ export function KitchenCollections() {
               aria-selected={i === active}
               aria-controls="k-panel"
               onClick={() => pick(i)}
-              className={`rounded-full px-6 py-3 font-display text-lg transition-colors duration-300 ${
+              className={`rounded-full px-5 py-2.5 font-display text-base md:px-6 md:py-3 md:text-lg transition-colors duration-300 ${
                 i === active ? "bg-teal text-ivory" : "bg-sand text-ink hover:bg-sand-deep"
               }`}
             >
@@ -65,10 +65,10 @@ export function KitchenCollections() {
           <div className="relative aspect-[4/3] lg:col-span-7 lg:aspect-auto lg:min-h-[560px]" data-k-image>
             <Image key={a.key} src={a.src} alt={a.alt} fill sizes="(min-width: 1024px) 58vw, 100vw" className="object-cover" />
           </div>
-          <div className="flex flex-col justify-center p-8 md:p-12 lg:col-span-5" data-k-spec>
+          <div className="flex flex-col justify-center p-6 md:p-12 lg:col-span-5" data-k-spec>
             <p className="text-sm font-semibold text-brass">{k.layout}</p>
-            <h3 className="mt-3 font-display text-4xl md:text-5xl">{k.name}</h3>
-            <ul className="mt-8 space-y-4">
+            <h3 className="mt-2 font-display text-3xl md:mt-3 md:text-5xl">{k.name}</h3>
+            <ul className="mt-6 grid gap-3 text-[0.9375rem] md:mt-8 md:gap-4 md:text-base">
               {k.features.map((f) => (
                 <li key={f} className="flex gap-3">
                   <span className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-teal text-ivory"><CheckIcon className="size-3.5" /></span>
@@ -76,9 +76,9 @@ export function KitchenCollections() {
                 </li>
               ))}
             </ul>
-            <div className="mt-10 flex flex-wrap gap-3">
-              <TransitionLink href="/contact" className="btn btn-teal">Discuss this kitchen</TransitionLink>
-              <a href="#estimate" className="btn btn-outline">Estimate the cost</a>
+            <div className="mt-8 grid grid-cols-2 gap-3 sm:flex md:mt-10">
+              <TransitionLink href="/contact" className="btn btn-teal !px-4">Enquire now</TransitionLink>
+              <a href="#estimate" className="btn btn-outline !px-4">Estimate cost</a>
             </div>
           </div>
         </div>

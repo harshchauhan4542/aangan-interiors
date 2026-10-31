@@ -44,17 +44,18 @@ export default function Home() {
       <StatsBand />
       <Intro />
       <ServicesGrid />
-      <section aria-labelledby="work-title" className="container-x py-24 md:py-32">
-        <div className="mb-12 flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
+      <section aria-labelledby="work-title" className="container-x py-16 md:py-32">
+        <div className="mb-8 flex flex-col justify-between gap-6 md:mb-12 lg:flex-row lg:items-end">
           <SectionHeading
             id="work-title"
             kicker="Featured projects"
             title="Homes we have handed over."
             text="Apartments, villas, offices and boutique stays across India, each delivered on a fixed quote."
           />
-          <TransitionLink href="/projects" className="btn btn-teal shrink-0">See all projects</TransitionLink>
+          <TransitionLink href="/projects" className="btn btn-teal hidden shrink-0 md:inline-flex">See all projects</TransitionLink>
         </div>
-        <ProjectsShowcase limit={4} />
+        <ProjectsShowcase limit={4} rail />
+        <TransitionLink href="/projects" className="btn btn-teal mt-6 w-full md:hidden">See all projects</TransitionLink>
       </section>
       <WhyUs />
       <KitchenCollections />

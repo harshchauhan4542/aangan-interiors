@@ -22,7 +22,7 @@ export function Faq() {
   );
 
   return (
-    <section aria-labelledby="faq-title" className="container-x grid gap-14 py-24 md:py-32 lg:grid-cols-12">
+    <section aria-labelledby="faq-title" className="container-x grid gap-14 py-16 md:py-32 lg:grid-cols-12">
       <div className="lg:col-span-4">
         <p className="kicker">Questions</p>
         <h2 id="faq-title" className="mt-5 text-h2">Asked by almost every family.</h2>

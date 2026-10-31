@@ -31,7 +31,7 @@ export function Testimonials() {
   const t = TESTIMONIALS[i];
 
   return (
-    <section aria-labelledby="reviews-title" className="jaali-light py-24 md:py-32">
+    <section aria-labelledby="reviews-title" className="jaali-light py-16 md:py-32">
       <div className="container-x grid items-center gap-14 lg:grid-cols-12">
         <div className="lg:col-span-4">
           <p className="kicker">Client stories</p>

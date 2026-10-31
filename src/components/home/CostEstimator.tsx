@@ -75,7 +75,7 @@ export function CostEstimator() {
 
 
   return (
-    <section id="estimate" aria-labelledby="estimate-title" className="scroll-mt-24 bg-sand py-24 md:py-32">
+    <section id="estimate" aria-labelledby="estimate-title" className="scroll-mt-24 bg-sand py-16 md:py-32">
       <div ref={box} className="container-x grid gap-12 lg:grid-cols-12">
         <div className="lg:col-span-5">
           <p className="kicker">Interior cost estimator</p>
@@ -85,7 +85,7 @@ export function CostEstimator() {
             after measuring the site.
           </p>
 
-          <div className="mt-10 space-y-8">
+          <div className="mt-8 space-y-7 md:mt-10 md:space-y-8">
             <Chips
               label="Home type"
               options={HOME_TYPES.map((h) => h.label)}
@@ -117,18 +117,18 @@ export function CostEstimator() {
         </div>
 
         <div className="lg:col-span-6 lg:col-start-7">
-          <div className="jaali-dark sticky top-28 overflow-hidden rounded-[2rem] p-8 text-ivory md:p-12" aria-live="polite">
+          <div className="jaali-dark overflow-hidden rounded-[2rem] p-6 text-ivory md:p-12 lg:sticky lg:top-28" aria-live="polite">
             <p className="text-sm text-ivory/70">Estimated investment</p>
-            <p className="mt-3 font-display text-5xl leading-tight md:text-6xl">
-              <span ref={lowRef}>{inr(low)}</span>
-              <span className="mx-3 text-brass-light">to</span>
-              <span ref={highRef}>{inr(high)}</span>
+            <p className="mt-3 font-display text-[2.1rem] leading-tight sm:text-5xl md:text-6xl">
+              <span ref={lowRef} className="whitespace-nowrap">{inr(low)}</span>
+              <span className="mx-2 text-[0.6em] text-brass-light md:mx-3">to</span>
+              <span ref={highRef} className="whitespace-nowrap">{inr(high)}</span>
             </p>
             <p className="mt-3 text-sm text-ivory/70">
               {home}, {area.toLocaleString("en-IN")} sq ft, {scope.toLowerCase()}, {pkg} finishes at about ₹{rate.toLocaleString("en-IN")} per sq ft
             </p>
 
-            <ul className="mt-10 space-y-5">
+            <ul className="mt-8 space-y-4 md:mt-10 md:space-y-5">
               {SPLIT.map((s) => (
                 <li key={s.label}>
                   <div className="flex justify-between text-sm">
@@ -142,7 +142,7 @@ export function CostEstimator() {
               ))}
             </ul>
 
-            <div className="mt-10 flex flex-wrap gap-3">
+            <div className="mt-8 grid gap-3 sm:flex md:mt-10">
               <TransitionLink href="/contact" className="btn btn-brass">Get my exact quote</TransitionLink>
               <TransitionLink href="/projects" className="btn btn-outline-light">See homes in this range</TransitionLink>
             </div>

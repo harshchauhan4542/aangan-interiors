@@ -8,7 +8,7 @@ const POINTS = ["Architects, designers and site engineers under one roof", "Our 
 
 export function Intro() {
   return (
-    <section aria-labelledby="intro-title" className="container-x grid items-center gap-16 py-24 md:py-32 lg:grid-cols-12">
+    <section aria-labelledby="intro-title" className="container-x grid items-center gap-16 py-16 md:py-32 lg:grid-cols-12">
       <div className="relative lg:col-span-6">
         <Frame asset="velvetDining" ratio={4 / 5} sizes="(min-width: 1024px) 38vw, 90vw" boxClassName="arch" className="w-[82%]" parallax />
         <Frame

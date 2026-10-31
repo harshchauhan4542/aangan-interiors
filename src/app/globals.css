@@ -171,6 +171,76 @@ html.lenis body {
     border-top-right-radius: 999px;
   }
 
+  /*
+   * Rail: a swipeable row of cards on phones that becomes a normal grid from tablet up.
+   * `.rail` bleeds to the screen edge from inside .container-x; `.rail-inset` is for an
+   * element that is itself the container.
+   */
+  .rail,
+  .rail-inset {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 1.25rem;
+    padding-bottom: 0.75rem;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .rail {
+    margin-inline: -1.25rem;
+    padding-inline: 1.25rem;
+  }
+  .rail::-webkit-scrollbar,
+  .rail-inset::-webkit-scrollbar {
+    display: none;
+  }
+  .rail > *,
+  .rail-inset > * {
+    flex: 0 0 82%;
+    scroll-snap-align: start;
+  }
+  @media (min-width: 768px) {
+    .rail,
+    .rail-inset {
+      display: grid;
+      overflow: visible;
+      padding-bottom: 0;
+    }
+    .rail {
+      margin-inline: 0;
+      padding-inline: 0;
+    }
+    .rail > *,
+    .rail-inset > * {
+      flex: initial;
+    }
+  }
+
+  /* Horizontally scrolling chip row on phones (filters, tabs) */
+  .chip-row {
+    display: flex;
+    gap: 0.5rem;
+    overflow-x: auto;
+    margin-inline: -1.25rem;
+    padding-inline: 1.25rem;
+    scrollbar-width: none;
+  }
+  .chip-row::-webkit-scrollbar {
+    display: none;
+  }
+  .chip-row > * {
+    flex-shrink: 0;
+  }
+  @media (min-width: 768px) {
+    .chip-row {
+      flex-wrap: wrap;
+      overflow: visible;
+      margin-inline: 0;
+      padding-inline: 0;
+    }
+  }
+
   .field {
     width: 100%;
     border-radius: 0.75rem;

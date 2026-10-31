@@ -25,7 +25,7 @@ export default function JournalPage() {
         text="Short, practical notes from our designers and site engineers, written for families planning their interiors."
         crumbs={[{ href: "/journal", label: "Journal" }]}
       />
-      <Insights limit={articles.length} />
+      <Insights limit={articles.length} rail={false} />
       <CtaBand source="journal" />
     </main>
   );

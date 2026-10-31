@@ -16,7 +16,7 @@ export function CtaBand({ source = "cta-band" }: { source?: string }) {
     <section aria-labelledby="cta-title" className="relative isolate overflow-hidden text-ivory">
       <Image src={a.src} alt="" fill sizes="100vw" className="-z-10 object-cover" />
       <div className="absolute inset-0 -z-10 bg-teal/85" />
-      <div className="container-x grid items-center gap-14 py-24 md:py-32 lg:grid-cols-12">
+      <div className="container-x grid items-center gap-14 py-16 md:py-32 lg:grid-cols-12">
         <div className="lg:col-span-6">
           <p className="kicker !text-brass-light">Planning your next space?</p>
           <h2 id="cta-title" className="mt-5 text-h2">Let&rsquo;s design a home your family will love coming back to.</h2>

@@ -10,8 +10,11 @@ import { TransitionLink } from "@/components/layout/TransitionLink";
 type Filter = "All" | ProjectType;
 const FILTERS: Filter[] = ["All", ...PROJECT_TYPES];
 
-/** Filterable project grid. `limit` shows the first n matches (homepage); omit for the full archive. */
-export function ProjectsShowcase({ limit }: { limit?: number }) {
+/**
+ * Filterable project grid. `limit` shows the first n matches (homepage); omit for the full archive.
+ * `rail` turns the list into a swipeable row on phones.
+ */
+export function ProjectsShowcase({ limit, rail }: { limit?: number; rail?: boolean }) {
   const [filter, setFilter] = useState<Filter>("All");
   const scope = useRef<HTMLDivElement>(null);
   const flipState = useRef<Flip.FlipState | null>(null);
@@ -46,7 +49,7 @@ export function ProjectsShowcase({ limit }: { limit?: number }) {
 
   return (
     <div ref={scope}>
-      <div role="group" aria-label="Filter projects" className="flex flex-wrap gap-2">
+      <div role="group" aria-label="Filter projects" className={rail ? "chip-row" : "flex flex-wrap gap-2"}>
         {FILTERS.map((f) => {
           const count = f === "All" ? projects.length : projects.filter((p) => p.type === f).length;
           const on = f === filter;
@@ -67,7 +70,7 @@ export function ProjectsShowcase({ limit }: { limit?: number }) {
       </div>
       <p className="sr-only" aria-live="polite">Showing {visible.length} projects</p>
 
-      <ul className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-12">
+      <ul className={`${rail ? "rail mt-8 md:mt-12" : "mt-12 grid"} gap-6 md:grid-cols-2 lg:grid-cols-12`}>
         {projects.map((p) => {
           const pos = visible.indexOf(p);
           // Rows alternate wide/narrow and narrow/wide so the grid never leaves a gap
@@ -82,7 +85,7 @@ export function ProjectsShowcase({ limit }: { limit?: number }) {
               className={wide ? "md:col-span-2 lg:col-span-7" : "lg:col-span-5"}
             >
               <TransitionLink href={`/projects/${p.slug}`} data-cursor="View project" className="group block">
-                <div className={`relative overflow-hidden rounded-3xl bg-sand ${wide ? "aspect-[16/10]" : "aspect-[4/5] lg:aspect-[8/7]"}`}>
+                <div className={`relative overflow-hidden rounded-3xl bg-sand ${wide ? (rail ? "aspect-[4/5] md:aspect-[16/10]" : "aspect-[16/10]") : "aspect-[4/5] lg:aspect-[8/7]"}`}>
                   <Image
                     src={a.src}
                     alt={a.alt}
